@@ -49,11 +49,4 @@ Demonstrates views and functions for prepaid telecom subscribers, recharge summa
 
 Demonstrates ward capacity checks using an `INSTEAD OF INSERT` trigger and audit-related objects.
 
-## Notes and Caution
-
-- These are learning/assignment scripts; some scripts contain hard-coded dates, database names, identifiers, sample credentials, or destructive database operations.
-- Review scripts before execution, especially `DROP`, rename, backup, restore, transaction, and trigger exercises.
-- Do not use sample passwords or credentials for production systems.
-- Several scripts may need to be executed in a specific order.
-- Some files include duplicate or partial exercises; run the intended section when a file contains work from more than one part.
 
